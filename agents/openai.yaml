@@ -1,0 +1,4 @@
+interface:
+  display_name: "Macaron Email"
+  short_description: "Generate branded HTML emails for Macaron AI"
+default_prompt: "Write a Macaron HTML email"
