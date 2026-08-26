@@ -1,6 +1,10 @@
 # Macaron Email Types
 
-Each type has a default structure. Adapt content per request; keep brand and layout consistent.
+Each entry below is a default playbook, not a complete email taxonomy. Before
+selecting one, use `references/email-architecture.md` to identify the objective,
+trigger, audience state, message job, and format. Adapt content per request; keep
+brand and layout consistent. The tone notes below are directional starting points;
+use `references/voice-and-tone.md` to adapt them to the topic and user context.
 
 ## get-started (New User Onboarding)
 
@@ -60,3 +64,5 @@ Each type has a default structure. Adapt content per request; keep brand and lay
 - All CTAs link to the app URL unless specified otherwise
 - "Need more help?" section defaults to Discord
 - No P.S. unless explicitly requested by the user
+- Marketing/lifecycle emails include a clear unsubscribe link when `{{unsubscribe_url}}` is available
+- Inactivity does not automatically call for more humor or intimacy; feature launches do not automatically call for more hype

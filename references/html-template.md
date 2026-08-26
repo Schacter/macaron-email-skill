@@ -96,7 +96,9 @@ Every Macaron email follows this skeleton. Replace `{{...}}` placeholders.
 <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px; max-width:600px;">
 <tr><td align="center" style="padding:22px 40px 8px 40px;">
     <p style="margin:0; font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; font-size:12px; line-height:20px; color:#ABAAA6;">
-        You&rsquo;re receiving this because you signed up for Macaron.<br>&copy; Macaron
+        You&rsquo;re receiving this because you signed up for Macaron.<br>
+        <a href="{{unsubscribe_url}}" target="_blank" style="color:#ABAAA6; text-decoration:underline;">Unsubscribe</a>
+        &nbsp;&middot;&nbsp;&copy; Macaron
     </p>
 </td></tr>
 </table>
@@ -242,6 +244,8 @@ For weekly-digest or prompt roundup emails.
 - Highlighted card: `background-color:#fff8f1; border:1.5px solid #FF5A70`
 - Default card: `background-color:#f7f5ef`
 - Link color: `#FF5A70` (brand-pink), never blue or purple
+- Marketing/lifecycle emails include a visible `{{unsubscribe_url}}` footer link when the variable is available
+- `List-Unsubscribe` and `List-Unsubscribe-Post` belong to the sending system's email headers, not the HTML body
 - Table-based layout only — no flexbox, no grid CSS
 - Inline all styles
 - Preheader auto-generated, hidden with `display:none`

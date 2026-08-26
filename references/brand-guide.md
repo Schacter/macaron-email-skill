@@ -57,6 +57,11 @@
 | Contact Email | `mailto:contact@macaron.im` |
 | Unsubscribe | `{{unsubscribe_url}}` (template variable) |
 
+For marketing and lifecycle emails, use `{{unsubscribe_url}}` in the visible footer
+when the sending system provides it. `List-Unsubscribe` and
+`List-Unsubscribe-Post` are sender-level headers and should be configured by the
+delivery system rather than written into the HTML body.
+
 ## Email Client Compatibility
 
 - All styles inline
