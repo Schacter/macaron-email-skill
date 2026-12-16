@@ -8,7 +8,7 @@ use `references/voice-and-tone.md` to adapt them to the topic and user context.
 
 ## get-started (New User Onboarding)
 
-- **Audience**: Registered within 3 days, sent < 5 messages
+- **Audience**: New or unactivated users; use a concrete product eligibility rule when one is available
 - **Goal**: Activate low-engagement new users
 - **Structure**:
   1. Logo + headline (welcome + value prop)
@@ -21,7 +21,7 @@ use `references/voice-and-tone.md` to adapt them to the topic and user context.
 
 ## winback (30-Day Churn Recovery)
 
-- **Audience**: No activity in ~30 days
+- **Audience**: Users whose activity has declined or stopped for a meaningful, declared window
 - **Goal**: Reactivate lapsed users
 - **Structure**:
   1. Logo + emotional headline ("we've missed you")
