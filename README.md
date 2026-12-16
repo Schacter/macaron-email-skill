@@ -57,8 +57,8 @@ Generated HTML defaults to `~/Desktop/edm/emails/` unless another path is reques
 Run the skill validator from the Codex skill-creator package:
 
 ```bash
-python3 /Users/schacter/.codex/skills/.system/skill-creator/scripts/quick_validate.py \
-  /Users/schacter/Documents/ChatGPT/skills/macaron-email
+python3 /path/to/skill-creator/scripts/quick_validate.py \
+  /path/to/macaron-email
 ```
 
 The validator checks the skill structure and frontmatter. For an actual email,
